@@ -1,0 +1,4 @@
+<resources>
+    <string name="tasky_widget_name">Tasky</string>
+    <string name="tasky_widget_description">Resize to see today’s tasks, the calendar, or both.</string>
+</resources>
