@@ -19,6 +19,6 @@ class ExampleInstrumentedTest {
     fun useAppContext() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("com.ra.tasky", appContext.packageName)
+        assertEquals("io.github.ragam20.tasky", appContext.packageName)
     }
 }
